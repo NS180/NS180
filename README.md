@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nandini Sharma</h1>
+<h1 align="center">Nandini Sharma</h1>
 
 <p align="center">
   🎓 Computer Science Student | 💻 Full Stack Developer | 🤖 ML & AI Enthusiast
