@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Nandini Sharma</h1>
 
-<!--
-**NS180/NS180** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  🎓 Computer Science Student | 💻 Full Stack Developer | 🤖 ML & AI Enthusiast
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+
+- 🎓 Computer Science student interested in software development and emerging technologies.
+- 💻 Interested in building full-stack applications and learning how systems work together.
+- 🤖 Currently exploring Machine Learning and Data Science.
+- 🧠 Practicing Data Structures & Algorithms to improve problem-solving.
+- 🚀 I enjoy learning by building and experimenting.
+
+---
+
+### 💻 Technical Skills
+
+**Languages:**  
+Java • Python • JavaScript • HTML • CSS
+
+**Frontend:**  
+React.js
+
+**Backend:**  
+Node.js • Express.js • REST APIs
+
+**Databases:**  
+MongoDB • MySQL
+
+**AI & Data:**  
+NumPy • Pandas • Matplotlib • Scikit-learn
+
+**Tools:**  
+Git • GitHub • VS Code • Postman
+
+---
+
+### 📚 Currently Learning
+
+- 🤖 Machine Learning
+- 🧠 Data Structures & Algorithms
+- 🌐 Full Stack Development
+
+---
+
+### 🌐 Connect With Me
+
+- 🐙 [GitHub](https://github.com/NS180)
+- 💼 [LinkedIn](https://www.linkedin.com/)
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NS180&show_icons=true&theme=github_dark&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NS180&layout=compact&theme=github_dark&hide_border=true" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NS180&theme=github-dark&hide_border=true" />
+</p>
